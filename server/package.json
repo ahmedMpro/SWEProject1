@@ -1,0 +1,27 @@
+{
+  "name": "campus-motion-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --no-warnings src/index.js",
+    "start": "node --no-warnings src/index.js",
+    "seed": "node --no-warnings src/db/seed-cli.js",
+    "db:setup": "node --no-warnings src/db/setup-cli.js",
+    "db:check": "node --no-warnings src/db/check.js",
+    "test": "node --no-warnings --test --test-concurrency=1 test/*.test.js",
+    "seed:miu": "node --no-warnings src/db/seed-miu-cli.js",
+    "bench:queries": "node --no-warnings scripts/count-queries.js",
+    "db:reset-demo": "node --no-warnings src/db/seed-demo-cli.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "nodemailer": "^10.1.0",
+    "pg": "^8.23.1"
+  }
+}
