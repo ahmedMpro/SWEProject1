@@ -1,0 +1,9 @@
+node_modules
+dist
+server/data
+.env
+*.log
+
+# curl cookie jars from manual API testing (they can hold session tokens)
+*.cookies
+cookies.txt
